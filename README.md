@@ -17,3 +17,8 @@ I worked closely with a teammate to shape the initial concept and build the prot
 </picture>
 
 *Sample analysis from the live app. Results are estimates, not investment advice.*
+
+
+## Contact
+
+[onurekren0@gmail.com](mailto:onurekren0@gmail.com)
