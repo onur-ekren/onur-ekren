@@ -6,6 +6,8 @@ Front-end developer building responsive web interfaces with JavaScript, TypeScri
 
 A wind energy pre-feasibility web app built with the Project Park team at the Gençlik 2053 Hackathon. Select a location to estimate annual power generation and explore investment payback scenarios.
 
+I worked closely with a teammate to shape the initial concept and build the prototype.
+
 [**Live demo**](https://aero-vise.vercel.app) · [Source code](https://github.com/onur-ekren/aero-vise)
 
 <picture>
