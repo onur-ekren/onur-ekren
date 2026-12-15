@@ -1,16 +1,13 @@
-## Hi there 👋
+# Onur Ekren
 
-<!--
-**onur-ekren/onur-ekren** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-end developer building responsive web interfaces with JavaScript, TypeScript, and React.
 
-Here are some ideas to get you started:
+## Featured project: AeroVise
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A wind energy pre-feasibility web app built with the Project Park team at the Gençlik 2053 Hackathon. Select a location to estimate annual power generation and explore investment payback scenarios.
+
+[**Live demo**](https://aero-vise.vercel.app) · [Source code](https://github.com/onur-ekren/aero-vise)
+
+![AeroVise sample analysis showing estimated annual generation, investment cost, and wind potential.](./aerovise-analysis.jpg)
+
+*Sample analysis from the live app. Results are estimates, not investment advice.*
