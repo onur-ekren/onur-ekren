@@ -8,6 +8,10 @@ A wind energy pre-feasibility web app built with the Project Park team at the Ge
 
 [**Live demo**](https://aero-vise.vercel.app) · [Source code](https://github.com/onur-ekren/aero-vise)
 
-![AeroVise sample analysis showing estimated annual generation, investment cost, and wind potential.](./aerovise-analysis.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./aerovise-analysis-dark.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="./aerovise-analysis.jpg">
+  <img alt="AeroVise sample analysis showing estimated annual generation, investment cost, and wind potential." src="./aerovise-analysis.jpg">
+</picture>
 
 *Sample analysis from the live app. Results are estimates, not investment advice.*
