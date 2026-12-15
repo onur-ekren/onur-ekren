@@ -1,6 +1,6 @@
 # Onur Ekren
 
-Front-end developer building responsive web interfaces with JavaScript, TypeScript, and React. I’m currently studying Front-End Software Development.
+Front-end developer building responsive web interfaces with JavaScript, TypeScript, and React. I’m currently studying Front-End Software Development at Karabük University.
 
 ## Featured project: AeroVise
 
